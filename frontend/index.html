@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AquaFlow | Premium Hydration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="home">
+  <div class="loader" id="loader"><span></span></div>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span>A</span>AquaFlow</a>
+    <button class="nav-toggle" aria-label="Open menu">Menu</button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="#customize">Customize</a>
+      <a href="contact.html">Contact</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button theme-toggle" aria-label="Toggle dark mode">Mode</button>
+      <a class="icon-button" href="cart.html" aria-label="Cart">Bag <b data-cart-count>0</b></a>
+      <a class="pill-button" href="auth.html">Login</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Premium reusable hydration</p>
+        <h1>Pure Hydration for Every Lifestyle</h1>
+        <p>Health-first bottles engineered for modern routines, clean taste, and a lower-waste future.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="products.html">Shop Now</a>
+          <a class="ghost-button" href="#mission">Our Mission</a>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="aura"></div>
+        <img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=900&q=85" alt="Premium AquaFlow water bottle" loading="eager">
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-heading">
+        <p class="eyebrow">Featured</p>
+        <h2>Built for every kind of day</h2>
+      </div>
+      <div class="product-grid" data-featured-products></div>
+    </section>
+
+    <section class="section customize-section reveal" id="customize">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Customize Bottle</p>
+          <h2>Design a bottle that feels unmistakably yours</h2>
+        </div>
+        <strong class="design-id" data-design-id>Design ID: AQF-NEW</strong>
+      </div>
+
+      <div class="customizer" data-customizer>
+        <form class="customizer-panel" data-customizer-form>
+          <fieldset>
+            <legend>Bottle type</legend>
+            <div class="option-grid compact">
+              <label><input type="radio" name="type" value="Steel bottle" data-price="39" checked><span>Steel</span></label>
+              <label><input type="radio" name="type" value="Plastic bottle" data-price="25"><span>Plastic</span></label>
+              <label><input type="radio" name="type" value="Glass bottle" data-price="34"><span>Glass</span></label>
+              <label><input type="radio" name="type" value="Insulated bottle" data-price="49"><span>Insulated</span></label>
+              <label><input type="radio" name="type" value="Gym bottle" data-price="32"><span>Gym</span></label>
+              <label><input type="radio" name="type" value="Kids bottle" data-price="29"><span>Kids</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Size</legend>
+            <div class="option-grid compact">
+              <label><input type="radio" name="size" value="500ml" data-price="0" checked><span>500ml</span></label>
+              <label><input type="radio" name="size" value="750ml" data-price="5"><span>750ml</span></label>
+              <label><input type="radio" name="size" value="1L" data-price="9"><span>1L</span></label>
+              <label><input type="radio" name="size" value="Custom capacity" data-price="12"><span>Custom</span></label>
+            </div>
+            <input type="text" name="customCapacity" placeholder="Custom capacity, e.g. 900ml">
+          </fieldset>
+
+          <fieldset>
+            <legend>Colors and finish</legend>
+            <div class="color-controls">
+              <label>Body color<input type="color" name="bodyColor" value="#0768f8"></label>
+              <label>Cap color<input type="color" name="capColor" value="#06111f"></label>
+              <label>Font color<input type="color" name="fontColor" value="#ffffff"></label>
+            </div>
+            <label>Gradient
+              <select name="gradient">
+                <option value="none" data-price="0">No gradient</option>
+                <option value="aqua" data-price="8">Aqua fade</option>
+                <option value="sunset" data-price="8">Sunset blend</option>
+                <option value="mono" data-price="6">Monochrome</option>
+              </select>
+            </label>
+            <div class="option-grid compact">
+              <label><input type="radio" name="finish" value="Matte finish" data-price="4" checked><span>Matte</span></label>
+              <label><input type="radio" name="finish" value="Gloss finish" data-price="3"><span>Gloss</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Custom text</legend>
+            <input type="text" name="engraving" maxlength="22" placeholder="Name engraving">
+            <textarea name="message" maxlength="80" placeholder="Quote or message"></textarea>
+            <div class="split-fields">
+              <label>Font
+                <select name="font">
+                  <option value="Montserrat">Montserrat</option>
+                  <option value="Poppins">Poppins</option>
+                  <option value="Georgia">Serif</option>
+                  <option value="Courier New">Mono</option>
+                </select>
+              </label>
+              <label>Position
+                <select name="textPosition">
+                  <option value="Front center">Front center</option>
+                  <option value="Front lower">Front lower</option>
+                  <option value="Back center">Back center</option>
+                  <option value="Vertical side">Vertical side</option>
+                </select>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Image or logo</legend>
+            <label class="upload-zone" data-upload-zone>
+              <input type="file" name="logo" accept="image/*">
+              <span>Drag and drop a logo, or tap to upload</span>
+            </label>
+            <div class="split-fields">
+              <label>Resize<input type="range" name="logoScale" min="40" max="140" value="82"></label>
+              <label>Rotate<input type="range" name="logoRotate" min="-45" max="45" value="0"></label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Stickers and designs</legend>
+            <div class="option-grid">
+              <label><input type="checkbox" name="stickers" value="Sports" data-price="4"><span>Sports</span></label>
+              <label><input type="checkbox" name="stickers" value="Anime" data-price="5"><span>Anime</span></label>
+              <label><input type="checkbox" name="stickers" value="Minimal" data-price="3"><span>Minimal</span></label>
+              <label><input type="checkbox" name="stickers" value="Motivational" data-price="4"><span>Motivational</span></label>
+              <label><input type="checkbox" name="stickers" value="Floral" data-price="5"><span>Floral</span></label>
+              <label><input type="checkbox" name="stickers" value="Gaming" data-price="5"><span>Gaming</span></label>
+            </div>
+          </fieldset>
+        </form>
+
+        <aside class="preview-panel">
+          <div class="preview-toolbar" aria-label="Bottle preview controls">
+            <button type="button" data-view="front" class="active">Front</button>
+            <button type="button" data-view="back">Back</button>
+            <button type="button" data-rotate="-20">Rotate</button>
+            <button type="button" data-zoom="1">Zoom</button>
+          </div>
+          <div class="bottle-stage">
+            <div class="bottle-preview" data-bottle-preview>
+              <span class="bottle-cap" data-cap-preview></span>
+              <div class="bottle-body" data-body-preview>
+                <span class="preview-text" data-preview-text>AquaFlow</span>
+                <img data-logo-preview alt="Uploaded logo preview">
+                <span class="preview-sticker" data-preview-sticker>Minimal</span>
+              </div>
+            </div>
+          </div>
+          <div class="price-box">
+            <div>
+              <span>Live total</span>
+              <strong data-custom-price>$0</strong>
+            </div>
+            <p data-price-breakdown>Base bottle included.</p>
+            <button class="primary-button" type="button" data-save-custom>Add Custom Bottle to Cart</button>
+            <small data-custom-status></small>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section feature-band reveal">
+      <div>
+        <p class="eyebrow">Why AquaFlow</p>
+        <h2>Cooler, cleaner, tougher.</h2>
+        <p>Vacuum insulation, certified safe materials, precision leak seals, and premium textures made for real daily use.</p>
+      </div>
+      <div class="feature-grid">
+        <article><b>24h</b><span>Cold retention</span></article>
+        <article><b>0%</b><span>BPA materials</span></article>
+        <article><b>5/5</b><span>Durability rating</span></article>
+        <article><b>1x</b><span>Reusable for years</span></article>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-heading">
+        <p class="eyebrow">Reviews</p>
+        <h2>Loved by daily movers</h2>
+      </div>
+      <div class="review-grid">
+        <article class="review-card"><span>5 stars</span><p>"The finish feels premium and my water stays cold through the entire workday."</p><b>Priya M.</b></article>
+        <article class="review-card"><span>5 stars</span><p>"Zero leaks in my gym bag. The sports bottle is now my everyday carry."</p><b>Arjun S.</b></article>
+        <article class="review-card"><span>5 stars</span><p>"Beautiful design, easy to clean, and a strong sustainability story."</p><b>Maya R.</b></article>
+      </div>
+    </section>
+
+    <section class="section mission reveal" id="mission">
+      <div>
+        <p class="eyebrow">Sustainability</p>
+        <h2>Less disposable plastic, more considered design.</h2>
+        <p>Every AquaFlow bottle is made to replace thousands of single-use bottles while keeping hydration effortless and stylish.</p>
+      </div>
+      <form class="newsletter" data-newsletter>
+        <h3>Join the hydration list</h3>
+        <input type="email" placeholder="Email address" required>
+        <button class="primary-button" type="submit">Subscribe</button>
+        <small data-newsletter-status></small>
+      </form>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-heading">
+        <p class="eyebrow">FAQ</p>
+        <h2>Quick answers</h2>
+      </div>
+      <div class="faq">
+        <details><summary>Are AquaFlow bottles BPA-free?</summary><p>Yes. Every bottle uses BPA-free, food-safe materials.</p></details>
+        <details><summary>Can I put bottles in the dishwasher?</summary><p>Some caps and polymer bottles are top-rack safe. Insulated and copper bottles should be hand washed.</p></details>
+        <details><summary>Do you support returns?</summary><p>Unused products can be returned within 30 days with original packaging.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <div class="chat-widget">
+    <button data-chat-toggle>Chat</button>
+    <form data-chat-box class="chat-box">
+      <b>AquaFlow Support</b>
+      <p>Ask us about bottles, orders, or care tips.</p>
+      <input placeholder="Type a message">
+    </form>
+  </div>
+
+  <footer class="site-footer">
+    <b>AquaFlow</b>
+    <span>Premium hydration for healthier routines.</span>
+  </footer>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

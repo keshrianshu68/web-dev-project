@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | AquaFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="auth">
+  <div class="loader" id="loader"><span></span></div>
+  <header class="site-header"></header>
+  <main class="auth-shell reveal">
+    <section>
+      <p class="eyebrow">AquaFlow Account</p>
+      <h1>Hydration, synced.</h1>
+      <p>Login to manage orders, reviews, wishlist, and premium checkout.</p>
+    </section>
+    <section class="auth-card">
+      <div class="tabs"><button class="active" data-auth-tab="login">Login</button><button data-auth-tab="signup">Signup</button></div>
+      <form data-login-form>
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="password" name="password" placeholder="Password" required>
+        <button class="primary-button" type="submit">Login</button>
+        <a href="#forgot">Forgot password?</a>
+      </form>
+      <form data-signup-form hidden>
+        <input name="name" placeholder="Full name" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="password" name="password" placeholder="Password, min 8 characters" minlength="8" required>
+        <button class="primary-button" type="submit">Create Account</button>
+      </form>
+      <form id="forgot" class="forgot-form">
+        <h3>Forgot password</h3>
+        <input type="email" placeholder="Email address">
+        <button class="ghost-button" type="button">Send reset link</button>
+      </form>
+      <small data-auth-status></small>
+    </section>
+  </main>
+  <footer class="site-footer"></footer>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

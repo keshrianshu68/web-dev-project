@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | AquaFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="checkout">
+  <div class="loader" id="loader"><span></span></div>
+  <header class="site-header"></header>
+  <main class="page-shell">
+    <section class="page-hero reveal">
+      <p class="eyebrow">Secure Checkout</p>
+      <h1>Confirm your order</h1>
+    </section>
+    <form class="checkout-grid reveal" data-checkout-form>
+      <section class="checkout-form">
+        <h2>Shipping Details</h2>
+        <input name="name" placeholder="Full name" required>
+        <input name="email" type="email" placeholder="Email" required>
+        <input name="phone" placeholder="Phone" required>
+        <input name="address" placeholder="Address" required>
+        <input name="city" placeholder="City" required>
+        <input name="postalCode" placeholder="Postal code" required>
+        <input name="country" placeholder="Country" required>
+      </section>
+      <aside class="cart-summary">
+        <h2>Payment</h2>
+        <div data-checkout-items></div>
+        <p class="total"><span>Total</span><b data-checkout-total>$0</b></p>
+        <select name="paymentProvider"><option value="stripe">Stripe</option><option value="razorpay">Razorpay UI</option><option value="cod">Cash on delivery</option></select>
+        <button class="primary-button" type="submit">Place Order</button>
+        <small data-checkout-status></small>
+      </aside>
+    </form>
+  </main>
+  <footer class="site-footer"></footer>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

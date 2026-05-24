@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart | AquaFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="cart">
+  <div class="loader" id="loader"><span></span></div>
+  <header class="site-header"></header>
+  <main class="page-shell">
+    <section class="page-hero reveal">
+      <p class="eyebrow">Shopping Cart</p>
+      <h1>Your hydration kit</h1>
+    </section>
+    <section class="cart-layout reveal">
+      <div data-cart-items></div>
+      <aside class="cart-summary">
+        <h2>Order Summary</h2>
+        <p><span>Subtotal</span><b data-cart-subtotal>$0</b></p>
+        <p><span>Shipping</span><b>Free</b></p>
+        <p class="total"><span>Total</span><b data-cart-total>$0</b></p>
+        <a class="primary-button" href="checkout.html">Checkout</a>
+      </aside>
+    </section>
+  </main>
+  <footer class="site-footer"></footer>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

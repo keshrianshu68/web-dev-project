@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | AquaFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="admin">
+  <div class="loader" id="loader"><span></span></div>
+  <header class="site-header"></header>
+  <main class="page-shell">
+    <section class="page-hero reveal">
+      <p class="eyebrow">Admin Dashboard</p>
+      <h1>Manage products, users, and orders</h1>
+    </section>
+    <section class="admin-grid reveal">
+      <form class="admin-form" data-admin-product-form>
+        <h2>Add Product</h2>
+        <input name="name" placeholder="Product name" required>
+        <input name="slug" placeholder="slug" required>
+        <input name="price" type="number" placeholder="Price" required>
+        <input name="capacity" placeholder="Capacity" required>
+        <input name="material" placeholder="Material" required>
+        <input name="temperatureRetention" placeholder="Temperature retention" required>
+        <input name="images" placeholder="Image URL" required>
+        <textarea name="description" placeholder="Description" required></textarea>
+        <button class="primary-button" type="submit">Add Product</button>
+        <small data-admin-status></small>
+      </form>
+      <div>
+        <div class="dashboard-cards">
+          <article><b data-admin-products>0</b><span>Products</span></article>
+          <article><b data-admin-users>0</b><span>Users</span></article>
+          <article><b data-admin-orders>0</b><span>Orders</span></article>
+        </div>
+        <div class="admin-list" data-admin-list></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"></footer>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

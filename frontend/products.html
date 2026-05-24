@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | AquaFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="products">
+  <div class="loader" id="loader"><span></span></div>
+  <header class="site-header"></header>
+  <main class="page-shell">
+    <section class="page-hero reveal">
+      <p class="eyebrow">AquaFlow Shop</p>
+      <h1>Choose your hydration system</h1>
+      <p>Search, filter, compare specs, and add your favorite premium bottle to cart.</p>
+    </section>
+    <section class="shop-layout reveal">
+      <aside class="filters">
+        <label>Search<input data-search placeholder="Smart, steel, kids"></label>
+        <label>Capacity<select data-capacity><option value="">All</option><option>500ml</option><option>750ml</option><option>1L</option></select></label>
+        <label>Material<input data-material placeholder="Steel, copper"></label>
+        <label>Max price<input data-max-price type="range" min="25" max="100" value="100"><span data-price-label>$10</span></label>
+        <button class="ghost-button" data-clear-filters>Clear</button>
+      </aside>
+      <div class="product-grid" data-products></div>
+    </section>
+  </main>
+  <div class="chat-widget"><button data-chat-toggle>Chat</button><form data-chat-box class="chat-box"><b>AquaFlow Support</b><p>Need help choosing?</p><input placeholder="Type a message"></form></div>
+  <footer class="site-footer"></footer>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
